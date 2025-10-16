@@ -71,16 +71,26 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-background">
       <header className="border-b sticky top-0 bg-background z-10">
-        <div className="max-w-4xl mx-auto px-4 sm:px-8 py-4 flex items-center justify-between">
-          <div className="flex items-center gap-3">
-            <div className="h-10 w-10 rounded-md bg-primary/10 flex items-center justify-center">
-              <GraduationCap className="h-6 w-6 text-primary" />
+        <div className="max-w-4xl mx-auto px-4 sm:px-8 py-3">
+          <div className="flex items-center justify-between mb-2">
+            <div className="flex items-center gap-3">
+              <div className="h-12 w-12 rounded-md bg-primary/10 flex items-center justify-center">
+                <GraduationCap className="h-7 w-7 text-primary" />
+              </div>
+              <div>
+                <h1 className="text-xl font-display font-bold leading-tight" data-testid="text-school-name">
+                  I.S.I.S. "G.D. Romagnosi"
+                </h1>
+                <p className="text-sm text-muted-foreground" data-testid="text-school-address">
+                  Erba - Via Carducci, 5
+                </p>
+              </div>
             </div>
-            <h1 className="text-2xl font-display font-bold" data-testid="text-app-title">
-              ProspettoMetro
-            </h1>
+            <ThemeToggle />
           </div>
-          <ThemeToggle />
+          <h2 className="text-lg font-semibold text-center" data-testid="text-app-title">
+            ProspettoMetro
+          </h2>
         </div>
       </header>
 
