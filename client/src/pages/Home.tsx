@@ -6,10 +6,11 @@ import { PrintView } from "@/components/PrintView";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Printer, GraduationCap, Database } from "lucide-react";
+import { Printer, Database } from "lucide-react";
 import { type ProspettoInput, type ProspettoResult, type Prospetto, type InsertProspetto } from "@shared/schema";
 import { apiRequest, queryClient } from "@/lib/queryClient";
 import { useToast } from "@/hooks/use-toast";
+import logoRomagnosi from "@assets/logo_romagnosi.png";
 
 export default function Home() {
   const [result, setResult] = useState<ProspettoResult | null>(null);
@@ -74,9 +75,12 @@ export default function Home() {
         <div className="max-w-4xl mx-auto px-4 sm:px-8 py-3">
           <div className="flex items-center justify-between mb-2">
             <div className="flex items-center gap-3">
-              <div className="h-12 w-12 rounded-md bg-primary/10 flex items-center justify-center">
-                <GraduationCap className="h-7 w-7 text-primary" />
-              </div>
+              <img 
+                src={logoRomagnosi} 
+                alt="Logo G.D. Romagnosi" 
+                className="h-16 w-auto object-contain"
+                data-testid="img-school-logo"
+              />
               <div>
                 <h1 className="text-xl font-display font-bold leading-tight" data-testid="text-school-name">
                   I.S.I.S. "G.D. Romagnosi"
